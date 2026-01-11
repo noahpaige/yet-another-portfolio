@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { spaceMono, ibmPlexMono, lexendDeca } from "./fonts";
 import { MagneticProvider } from "@/context/MagneticContext";
@@ -69,6 +70,7 @@ export default function RootLayout({
         <HardwareCapabilityProvider>
           <MagneticProvider>{children}</MagneticProvider>
         </HardwareCapabilityProvider>
+        <Analytics />
       </body>
     </html>
   );
